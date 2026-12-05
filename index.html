@@ -4,93 +4,128 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Petit Rouage – applications mobiles</title>
-<meta name="description" content="Petit Rouage conçoit des applications mobiles simples, en français, qui respectent la vie privée : Envoi Protégé, Moufi et Alvéo.">
-<style>
-  :root { --fond: #ffffff; --carte: #f3f8f7; --texte: #12302d; --discret: #4b625f; --accent: #0f766e; --ligne: #d5e3e1; }
-  @media (prefers-color-scheme: dark) {
-    :root { --fond: #0e1b1a; --carte: #152927; --texte: #e3efed; --discret: #a3bab6; --accent: #5fd0c3; --ligne: #264240; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--fond); color: var(--texte); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
-  header { display: flex; align-items: center; gap: 14px; }
-  header svg { width: 48px; height: 48px; color: var(--accent); flex: none; }
-  h1 { font-size: 2rem; line-height: 1.2; margin: 0; }
-  .accroche { font-size: 1.15rem; color: var(--discret); margin: 16px 0 32px; }
-  h2 { font-size: 1.25rem; margin: 2.5rem 0 .75rem; color: var(--accent); }
-  .carte { background: var(--carte); border-radius: 16px; padding: 18px 20px; }
-  .carte h3 { margin: 0 0 6px; font-size: 1.15rem; }
-  .carte p { margin: 0 0 10px; }
-  .statut { display: inline-block; font-size: .9rem; font-weight: 600; padding: 3px 10px; border-radius: 999px; border: 1px solid var(--ligne); }
-  a { color: var(--accent); }
-  dl { display: grid; grid-template-columns: max-content 1fr; gap: 6px 16px; margin: 0; }
-  dt { color: var(--discret); }
-  dd { margin: 0; }
-  @media (max-width: 520px) { dl { grid-template-columns: 1fr; } dd { margin-bottom: 8px; } }
-  footer { margin-top: 3rem; padding-top: 16px; border-top: 1px solid var(--ligne); color: var(--discret); font-size: .9rem; }
-</style>
+<meta name="description" content="Petit Rouage conçoit des applications mobiles simples, en français, qui respectent la vie privée : Envoi Protégé, Moufi, Alvéo et Coussinets.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://petitrouage.github.io/">
+<meta property="og:title" content="Petit Rouage">
+<meta property="og:description" content="Des applis Android faites maison, un petit rouage à la fois.">
+<meta property="og:image" content="https://petitrouage.github.io/assets/partage.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFF3DC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#21160E" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/mascotte.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icone-180.png">
+<link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-<main>
-<header>
-  <svg viewBox="0 0 48 48" aria-hidden="true">
-    <g fill="currentColor">
-      <rect x="20.5" y="2" width="7" height="10" rx="1.5"/>
-      <rect x="20.5" y="2" width="7" height="10" rx="1.5" transform="rotate(45 24 24)"/>
-      <rect x="20.5" y="2" width="7" height="10" rx="1.5" transform="rotate(90 24 24)"/>
-      <rect x="20.5" y="2" width="7" height="10" rx="1.5" transform="rotate(135 24 24)"/>
-      <rect x="20.5" y="2" width="7" height="10" rx="1.5" transform="rotate(180 24 24)"/>
-      <rect x="20.5" y="2" width="7" height="10" rx="1.5" transform="rotate(225 24 24)"/>
-      <rect x="20.5" y="2" width="7" height="10" rx="1.5" transform="rotate(270 24 24)"/>
-      <rect x="20.5" y="2" width="7" height="10" rx="1.5" transform="rotate(315 24 24)"/>
-      <circle cx="24" cy="24" r="14"/>
-    </g>
-    <circle cx="24" cy="24" r="5.5" fill="var(--fond)"/>
-  </svg>
-  <h1>Petit Rouage</h1>
+<body class="accueil">
+
+<header class="banniere">
+  <div class="banniere-contenu">
+    <img class="mascotte" src="assets/mascotte.svg" alt="" width="205" height="208">
+    <div>
+      <h1>Petit Rouage</h1>
+      <div class="trait" aria-hidden="true"></div>
+      <p class="devise">Des applis Android faites maison, <span>un petit rouage à la fois</span></p>
+    </div>
+  </div>
+  <nav class="menu" aria-label="Sections de la page">
+    <a href="#applications">Applications</a>
+    <a href="#contact">Contact</a>
+    <a href="#mentions-legales">Mentions légales</a>
+    <a class="bouton" href="https://www.youtube.com/@petitrouage">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H5a4 4 0 0 1-4-4V8a4 4 0 0 1 4-4Zm5 4.5v7l6-3.5Z"/></svg>
+      Chaîne YouTube
+    </a>
+  </nav>
 </header>
 
+<main>
 <p class="accroche">Des applications mobiles simples, en français, qui respectent la vie privée de leurs utilisateurs.</p>
 
+<section id="applications">
 <h2>Applications</h2>
-<div class="carte">
-  <h3>Envoi Protégé</h3>
+<div class="grille">
+
+<article class="carte">
+  <div class="carte-entete">
+    <img src="assets/icones/envoi-protege.png" alt="" width="72" height="72">
+    <div>
+      <h3>Envoi Protégé</h3>
+      <span class="statut disponible">Disponible sur Google Play (Android)</span>
+    </div>
+  </div>
   <p>Protéger un document avant de l'envoyer : masquer un IBAN ou un visage, ajouter un filigrane au nom du destinataire
   et supprimer les données cachées d'une photo ou d'un PDF. Les documents restent sur le téléphone.</p>
-  <p><span class="statut">Bientôt sur Google Play (Android)</span></p>
-  <p><a href="envoi-protege/politique-de-confidentialite.html">Politique de confidentialité d'Envoi Protégé</a></p>
-</div>
+  <p class="telecharger"><a class="bouton" href="https://play.google.com/store/apps/details?id=fr.envoiprotege.app" aria-label="Voir sur Google Play : Envoi Protégé">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5Z"/></svg>
+    Voir sur Google Play</a></p>
+  <p class="liens"><a href="envoi-protege/politique-de-confidentialite.html">Politique de confidentialité d'Envoi Protégé</a></p>
+</article>
 
-<div class="carte" style="margin-top: 16px;">
-  <h3>Moufi</h3>
+<article class="carte">
+  <div class="carte-entete">
+    <img src="assets/icones/moufi.png" alt="" width="72" height="72">
+    <div>
+      <h3>Moufi</h3>
+      <span class="statut disponible">Disponible sur Google Play (Android)</span>
+    </div>
+  </div>
   <p>Prendre soin d'une petite créature toute ronde, et penser à soi au passage : chaque soin rappelle un petit geste
   du quotidien, sans pression et sans reproche. Pas de compte, pas de publicité, les données restent sur le téléphone.</p>
-  <p><span class="statut">Bientôt sur Google Play (Android)</span></p>
-  <p><a href="moufi/politique-de-confidentialite.html">Politique de confidentialité de Moufi</a></p>
-</div>
+  <p class="telecharger"><a class="bouton" href="https://play.google.com/store/apps/details?id=app.moufi" aria-label="Voir sur Google Play : Moufi">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5Z"/></svg>
+    Voir sur Google Play</a></p>
+  <p class="liens"><a href="moufi/politique-de-confidentialite.html">Politique de confidentialité de Moufi</a></p>
+</article>
 
-<div class="carte" style="margin-top: 16px;">
-  <h3>Alvéo</h3>
+<article class="carte">
+  <div class="carte-entete">
+    <img src="assets/icones/alveo.png" alt="" width="72" height="72">
+    <div>
+      <h3>Alvéo</h3>
+      <span class="statut disponible">Disponible sur Google Play (Android)</span>
+    </div>
+  </div>
   <p>Un démineur tout doux sur une grille d'alvéoles : chaque grille se résout par la logique, sans jamais deviner.
   Le miel gagné sert à agrandir sa ruche et à découvrir des espèces d'abeilles.</p>
-  <p><span class="statut">Bientôt sur Google Play (Android)</span></p>
-  <p><a href="alveo/politique-de-confidentialite.html">Politique de confidentialité d'Alvéo</a> ·
+  <p class="telecharger"><a class="bouton" href="https://play.google.com/store/apps/details?id=fr.alveo.app" aria-label="Voir sur Google Play : Alvéo">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5Z"/></svg>
+    Voir sur Google Play</a></p>
+  <p class="liens"><a href="alveo/politique-de-confidentialite.html">Politique de confidentialité d'Alvéo</a> ·
   <a href="alveo/privacy-policy.html" hreflang="en" lang="en">Privacy policy (English)</a></p>
-</div>
+</article>
 
-<div class="carte" style="margin-top: 16px;">
-  <h3>Coussinets</h3>
+<article class="carte">
+  <div class="carte-entete">
+    <img src="assets/icones/coussinets.png" alt="" width="72" height="72">
+    <div>
+      <h3>Coussinets</h3>
+      <span class="statut">Bientôt sur Google Play (Android)</span>
+    </div>
+  </div>
   <p>Un puzzle de logique avec des chats : un chat par ligne, par colonne et par coussin, sans que deux
   chats se touchent. Chaque grille se résout sans jamais deviner.</p>
-  <p><span class="statut">Bientôt sur Google Play (Android)</span></p>
-  <p><a href="coussinets/politique-de-confidentialite.html">Politique de confidentialité de Coussinets</a> ·
+  <p class="liens"><a href="coussinets/politique-de-confidentialite.html">Politique de confidentialité de Coussinets</a> ·
   <a href="coussinets/politique-de-confidentialite.html#en" hreflang="en" lang="en">Privacy policy (English)</a></p>
+</article>
+
 </div>
+</section>
 
+<section id="contact">
 <h2>Contact</h2>
-<p><a href="mailto:jonestown91@gmail.com">jonestown91@gmail.com</a></p>
+<div class="bloc">
+  <p>Une question, une idée, un bug à signaler ? Écrivez-moi, ou retrouvez Petit Rouage sur YouTube.</p>
+  <p class="actions">
+    <a class="bouton" href="mailto:petitrouage@proton.me">petitrouage@proton.me</a>
+    <a class="bouton secondaire" href="https://www.youtube.com/@petitrouage">youtube.com/@petitrouage</a>
+  </p>
+</div>
+</section>
 
+<section id="mentions-legales">
 <h2>Mentions légales</h2>
+<div class="bloc">
 <dl>
   <dt>Éditeur</dt>
   <dd>Ludovic STEPHANT, entrepreneur individuel (EI), nom commercial « Petit Rouage »</dd>
@@ -101,20 +136,30 @@
   <dt>Téléphone</dt>
   <dd><a href="tel:+33635578280">06 35 57 82 80</a></dd>
   <dt>E-mail</dt>
-  <dd><a href="mailto:jonestown91@gmail.com">jonestown91@gmail.com</a></dd>
+  <dd><a href="mailto:petitrouage@proton.me">petitrouage@proton.me</a></dd>
   <dt>Directeur de la publication</dt>
   <dd>Ludovic STEPHANT</dd>
   <dt>Hébergeur</dt>
   <dd>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis – <a href="https://github.com">github.com</a></dd>
 </dl>
+</div>
+</section>
 
+<section id="donnees-personnelles">
 <h2>Données personnelles</h2>
+<div class="bloc">
 <p>Ce site ne dépose aucun cookie et ne contient aucun outil de mesure d'audience. Son hébergeur, GitHub, peut enregistrer
 l'adresse IP des visiteurs dans ses journaux techniques (voir la
 <a href="https://docs.github.com/fr/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité de GitHub</a>).
-Pour toute question : <a href="mailto:jonestown91@gmail.com">jonestown91@gmail.com</a>.</p>
-
-<footer>© 2026 Petit Rouage – Ludovic STEPHANT EI</footer>
+Pour toute question : <a href="mailto:petitrouage@proton.me">petitrouage@proton.me</a>.</p>
+</div>
+</section>
 </main>
+
+<footer class="pied">
+  <img src="assets/mascotte.svg" alt="" width="40" height="41">
+  <p>© 2026 Petit Rouage – Ludovic STEPHANT EI</p>
+</footer>
+
 </body>
 </html>
