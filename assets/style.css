@@ -1,27 +1,54 @@
-/* Petit Rouage : style commun à toutes les pages (thème bleu nuit, d'après le logo) */
+/* Petit Rouage : style commun à toutes les pages (thèmes clair et sombre, d'après le logo) */
 
 @font-face { font-family: "Poppins"; font-weight: 400; font-display: swap; src: url("polices/poppins-400.woff2") format("woff2"); }
 @font-face { font-family: "Poppins"; font-weight: 600; font-display: swap; src: url("polices/poppins-600.woff2") format("woff2"); }
 @font-face { font-family: "Poppins"; font-weight: 700; font-display: swap; src: url("polices/poppins-700.woff2") format("woff2"); }
 
 :root {
-  color-scheme: dark;
-  --fond: #0d1225;
-  --fond-bas: #131933;
-  --carte: #151b38;
-  --texte: #dde3f5;
-  --titre: #ffffff;
-  --discret: #a9b3d8;
+  color-scheme: light dark;
+  --fond: #f4f6ff;
+  --fond-bas: #e6eafd;
+  --carte: #ffffff;
+  --texte: #263052;
+  --titre: #0b1020;
+  --discret: #505a82;
   --accent: #22d3ee;
-  --accent-fonce: #0e7f96;
-  --lien: #7dd3fc;
-  --ligne: #2a3262;
-  --encadre: #1d2650;
+  --accent-fonce: #0f9bb4;
+  --focus: #5b45e6;
+  --lien: #4a3fd6;
+  --ligne: #d9dff5;
+  --encadre: #e9edff;
   --sur-accent: #04222b;
-  --dispo-fond: #12383a;
-  --dispo-texte: #8cf0d4;
-  --degrade: linear-gradient(135deg, #6479fa, #38bdf8);
+  --dispo-fond: #d3f3ec;
+  --dispo-texte: #0b5a4b;
+  --halo: rgb(124 92 255 / .28);
+  --halo-banniere-1: rgb(124 92 255 / .16);
+  --halo-banniere-2: rgb(34 211 238 / .16);
+  --ombre-icone: rgb(11 16 32 / .22);
+  --degrade: linear-gradient(135deg, #7c5cff, #22d3ee);
   --titres: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #0d1225;
+    --fond-bas: #131933;
+    --carte: #151b38;
+    --texte: #dde3f5;
+    --titre: #ffffff;
+    --discret: #a9b3d8;
+    --accent-fonce: #0e7f96;
+    --focus: #22d3ee;
+    --lien: #7dd3fc;
+    --ligne: #2a3262;
+    --encadre: #1d2650;
+    --dispo-fond: #12383a;
+    --dispo-texte: #8cf0d4;
+    --halo: rgb(124 92 255 / .5);
+    --halo-banniere-1: rgb(124 92 255 / .30);
+    --halo-banniere-2: rgb(34 211 238 / .16);
+    --ombre-icone: rgb(0 0 0 / .35);
+  }
 }
 
 * { box-sizing: border-box; }
@@ -37,7 +64,7 @@ body {
 
 h1, h2, h3 { font-family: var(--titres); color: var(--titre); text-wrap: balance; }
 a { color: var(--lien); text-underline-offset: .18em; }
-a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
 
 /* ---------- Accueil : bannière ---------- */
 
@@ -54,8 +81,8 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-
   inset: 0;
   z-index: -1;
   background:
-    radial-gradient(ellipse 60% 70% at 18% 40%, rgb(100 121 250 / .30), transparent 70%),
-    radial-gradient(ellipse 50% 60% at 85% 80%, rgb(34 211 238 / .16), transparent 70%);
+    radial-gradient(ellipse 60% 70% at 18% 40%, var(--halo-banniere-1), transparent 70%),
+    radial-gradient(ellipse 50% 60% at 85% 80%, var(--halo-banniere-2), transparent 70%);
 }
 .banniere-contenu {
   display: flex;
@@ -64,7 +91,7 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-
   gap: 24px 48px;
   flex-wrap: wrap;
 }
-.logo { position: relative; flex: none; width: clamp(150px, 24vw, 230px); aspect-ratio: 1; filter: drop-shadow(0 0 28px rgb(100 121 250 / .45)); }
+.logo { position: relative; flex: none; width: clamp(150px, 24vw, 230px); aspect-ratio: 1; filter: drop-shadow(0 0 28px var(--halo)); }
 .logo img { position: absolute; inset: 0; width: 100%; height: 100%; }
 .logo .logo-engrenage { transition: transform .8s ease; }
 .logo:hover .logo-engrenage { transform: rotate(45deg); }
@@ -121,7 +148,7 @@ section { scroll-margin-top: 16px; }
 }
 .carte { display: flex; flex-direction: column; }
 .carte-entete { display: flex; align-items: center; gap: 16px; }
-.carte-entete img { width: 72px; height: 72px; flex: none; border-radius: 18px; box-shadow: 0 2px 10px rgb(0 0 0 / .35); }
+.carte-entete img { width: 72px; height: 72px; flex: none; border-radius: 18px; box-shadow: 0 2px 10px var(--ombre-icone); }
 .carte h3 { margin: 0 0 6px; font-size: 1.25rem; line-height: 1.3; }
 .statut { display: inline-block; padding: 3px 11px; border-radius: 999px; background: var(--encadre); color: var(--titre); font-size: .8rem; font-weight: 600; line-height: 1.5; }
 .statut.disponible { background: var(--dispo-fond); color: var(--dispo-texte); }
@@ -154,7 +181,7 @@ dd { margin: 0; }
 
 .politique { background: linear-gradient(var(--fond), var(--fond-bas)) fixed; min-height: 100vh; }
 .entete { display: flex; justify-content: center; padding: 22px 16px 18px; }
-.entete img { filter: drop-shadow(0 0 10px rgb(100 121 250 / .5)); }
+.entete img { filter: drop-shadow(0 0 10px var(--halo)); }
 .entete a { display: inline-flex; align-items: center; gap: 12px; font: 700 1.45rem/1.2 var(--titres); color: var(--titre); text-decoration: none; }
 .politique main {
   max-width: 780px;
@@ -214,6 +241,6 @@ hr { margin: 3rem 0; border: 0; border-top: 2px solid var(--ligne); }
   background: var(--degrade);
   color: #0b1020;
   font: 700 1.5rem/1 var(--titres);
-  box-shadow: 0 2px 10px rgb(0 0 0 / .35);
+  box-shadow: 0 2px 10px var(--ombre-icone);
 }
 @media (max-width: 420px) { .icone-saas { width: 60px; height: 60px; font-size: 1.3rem; } }
