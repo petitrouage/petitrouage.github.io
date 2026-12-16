@@ -231,16 +231,5 @@ hr { margin: 3rem 0; border: 0; border-top: 2px solid var(--ligne); }
 @media (prefers-reduced-motion: reduce) { .espace, .menu a, .bouton { transition: none; } .espace:hover, .menu a:hover, .bouton:hover { transform: none; } }
 
 .intro-espace { margin: -.3rem 0 1.1rem; color: var(--discret); }
-.icone-saas {
-  display: grid;
-  place-items: center;
-  width: 72px;
-  height: 72px;
-  flex: none;
-  border-radius: 18px;
-  background: var(--degrade);
-  color: #0b1020;
-  font: 700 1.5rem/1 var(--titres);
-  box-shadow: 0 2px 10px var(--ombre-icone);
-}
-@media (max-width: 420px) { .icone-saas { width: 60px; height: 60px; font-size: 1.3rem; } }
+/* Icônes des SaaS : tuile claire neutre pour que chaque icône reste lisible en thème clair comme en thème sombre */
+.carte-entete .icone-saas { padding: 11px; background: #f8f5ee; box-shadow: 0 2px 10px var(--ombre-icone), inset 0 0 0 1px rgb(11 16 32 / .08); }
