@@ -204,3 +204,37 @@ th { color: var(--discret); font-weight: 600; }
 }
 hr { margin: 3rem 0; border: 0; border-top: 2px solid var(--ligne); }
 .politique footer { margin-top: 2.5rem; padding-top: 16px; border-top: 2px solid var(--ligne); color: var(--discret); font-size: .9rem; }
+
+/* ---------- Accueil : deux espaces (applications mobiles / SaaS) ---------- */
+
+.espaces { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; max-width: 640px; margin: 28px auto 0; }
+.espace {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 20px;
+  background: var(--carte);
+  border: 2px solid var(--ligne);
+  border-radius: 22px;
+  text-decoration: none;
+  transition: transform .15s ease, border-color .15s ease;
+}
+.espace:hover { transform: translateY(-2px); border-color: var(--accent); }
+.espace-titre { font: 700 1.1rem/1.3 var(--titres); color: var(--titre); }
+.espace-texte { font-size: .93rem; line-height: 1.45; color: var(--discret); }
+@media (prefers-reduced-motion: reduce) { .espace, .menu a, .bouton { transition: none; } .espace:hover, .menu a:hover, .bouton:hover { transform: none; } }
+
+.intro-espace { margin: -.3rem 0 1.1rem; color: var(--discret); }
+.icone-saas {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  flex: none;
+  border-radius: 18px;
+  background: var(--accent);
+  color: var(--sur-accent);
+  font: 700 1.5rem/1 var(--titres);
+  box-shadow: 0 2px 8px rgb(90 58 34 / .18);
+}
+@media (max-width: 420px) { .icone-saas { width: 60px; height: 60px; font-size: 1.3rem; } }
