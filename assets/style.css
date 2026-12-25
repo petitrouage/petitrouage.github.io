@@ -157,8 +157,6 @@ img { max-width: 100%; }
 .mobiles .projet-texte { padding-right: 0; }
 .mobiles .projet-image { position: relative; min-height: 460px; }
 .mobiles .telephone { position: absolute; left: 11%; right: 11%; top: clamp(28px, 3.4vw, 44px); }
-.mobiles .coussinets .projet-image { display: grid; align-items: end; }
-.coussinets .projet-image img { display: block; width: 114%; max-width: none; height: auto; margin: 0 0 28px 6px; }
 
 .saas .projet-image { padding-left: clamp(22px, 2.8vw, 36px); }
 .saas .navigateur { border-radius: 14px 0 0 0; box-shadow: none; }
@@ -167,7 +165,7 @@ img { max-width: 100%; }
 .envoi-protege { --champ: #0d655c; }
 .moufi { --champ: #b32648; }
 .alveo { --champ: #f4c04a; --sur: #2a1a06; --bouton: #2a1a06; --sur-bouton: #fff; }
-.coussinets { --champ: #b9d3ee; --sur: #16203c; }
+.coussinets { --champ: #b9d3ee; --sur: #16203c; --bouton: #16203c; --sur-bouton: #fff; }
 .calcul-nounou { --champ: #55304d; }
 .indivio { --champ: #1f4d4a; }
 .trimestres { --champ: #9a4025; }
@@ -203,7 +201,6 @@ img { max-width: 100%; }
   .mobiles .projet-texte { padding-right: clamp(22px, 2.8vw, 36px); }
   .mobiles .projet-image { min-height: 0; height: 320px; }
   .mobiles .telephone { left: 50%; right: auto; top: 0; width: min(250px, 74%); transform: translateX(-50%); }
-  .coussinets .projet-image img { width: min(88%, 380px); margin: 0 auto 24px; }
 }
 @media (max-width: 860px) {
   .ouverture .cadre, .contact .cadre, .legal .cadre { grid-template-columns: minmax(0, 1fr); }
