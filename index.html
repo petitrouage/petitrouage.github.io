@@ -26,19 +26,209 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Petit Rouage",
-  "url": "https://petitrouage.github.io/",
-  "logo": "https://petitrouage.github.io/assets/favicon-192.png",
-  "email": "petitrouage@proton.me",
-  "founder": { "@type": "Person", "name": "Ludovic STEPHANT" },
-  "sameAs": ["https://www.youtube.com/@petitrouage"],
-  "makesOffer": [
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Création de site web" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Création de SaaS" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Création d'application mobile" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Audit de référencement SEO et GEO" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Référencement SEO et GEO" } }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://petitrouage.github.io/#organisation",
+      "name": "Petit Rouage",
+      "url": "https://petitrouage.github.io/",
+      "logo": "https://petitrouage.github.io/assets/favicon-192.png",
+      "email": "petitrouage@proton.me",
+      "founder": {
+        "@type": "Person",
+        "name": "Ludovic STEPHANT"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@petitrouage"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Création de site web"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Création de SaaS"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Création d'application mobile"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Audit de référencement SEO et GEO"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Référencement SEO et GEO"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://petitrouage.github.io/#site",
+      "name": "Petit Rouage",
+      "url": "https://petitrouage.github.io/",
+      "inLanguage": "fr",
+      "publisher": {
+        "@id": "https://petitrouage.github.io/#organisation"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://petitrouage.github.io/#realisations",
+      "name": "Réalisations de Petit Rouage",
+      "numberOfItems": 8,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "MobileApplication",
+            "name": "Envoi Protégé",
+            "description": "Protéger un document avant de l'envoyer : masquer un IBAN ou un visage, ajouter un filigrane au nom du destinataire et supprimer les données cachées d'une photo ou d'un PDF. Les documents restent sur le téléphone.",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Android",
+            "inLanguage": "fr",
+            "url": "https://play.google.com/store/apps/details?id=fr.envoiprotege.app",
+            "installUrl": "https://play.google.com/store/apps/details?id=fr.envoiprotege.app",
+            "publisher": {
+              "@id": "https://petitrouage.github.io/#organisation"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "MobileApplication",
+            "name": "Moufi",
+            "description": "Prendre soin d'une petite créature toute ronde, et penser à soi au passage : chaque soin rappelle un petit geste du quotidien, sans pression et sans reproche. Pas de compte, pas de publicité, les données restent sur le téléphone.",
+            "applicationCategory": "LifestyleApplication",
+            "operatingSystem": "Android",
+            "inLanguage": "fr",
+            "url": "https://play.google.com/store/apps/details?id=app.moufi",
+            "installUrl": "https://play.google.com/store/apps/details?id=app.moufi",
+            "publisher": {
+              "@id": "https://petitrouage.github.io/#organisation"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "MobileApplication",
+            "name": "Alvéo",
+            "description": "Un démineur tout doux sur une grille d'alvéoles : chaque grille se résout par la logique, sans jamais deviner. Le miel gagné sert à agrandir sa ruche et à découvrir des espèces d'abeilles.",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Android",
+            "inLanguage": "fr",
+            "url": "https://play.google.com/store/apps/details?id=fr.alveo.app",
+            "installUrl": "https://play.google.com/store/apps/details?id=fr.alveo.app",
+            "publisher": {
+              "@id": "https://petitrouage.github.io/#organisation"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "MobileApplication",
+            "name": "Coussinets",
+            "description": "Un puzzle de logique avec des chats : un chat par ligne, par colonne et par coussin, sans que deux chats se touchent. Chaque grille se résout sans jamais deviner.",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Android",
+            "inLanguage": "fr",
+            "url": "https://petitrouage.github.io/#applications-mobiles",
+            "creativeWorkStatus": "Bientôt sur Google Play",
+            "publisher": {
+              "@id": "https://petitrouage.github.io/#organisation"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "WebApplication",
+            "name": "Calcul Nounou",
+            "description": "Calculer le salaire mensualisé d'une assistante maternelle, ses congés payés acquis et le préavis, avec le détail de chaque calcul. Sans compte : tout est calculé dans le navigateur.",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Tous (navigateur web)",
+            "inLanguage": "fr",
+            "url": "https://calculnounou.fr/",
+            "publisher": {
+              "@id": "https://petitrouage.github.io/#organisation"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "WebApplication",
+            "name": "Indivio",
+            "description": "Le compte d'indivision en ligne : chaque co-indivisaire note ce qu'il paie ou reçoit, avec le justificatif, et un export propre est prêt pour le notaire le jour du partage.",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Tous (navigateur web)",
+            "inLanguage": "fr",
+            "url": "https://indivio.fr/",
+            "publisher": {
+              "@id": "https://petitrouage.github.io/#organisation"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "WebApplication",
+            "name": "Trimestres Retrouvés",
+            "description": "Vérifier son relevé de carrière avant la retraite, repérer les trimestres oubliés et savoir comment les récupérer. Le relevé reste dans le navigateur.",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Tous (navigateur web)",
+            "inLanguage": "fr",
+            "url": "https://trimestres-retrouves.fr/",
+            "publisher": {
+              "@id": "https://petitrouage.github.io/#organisation"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "WebApplication",
+            "name": "Case Oubliée",
+            "description": "Repérer les réductions et crédits d'impôt oubliés sur sa déclaration de revenus, avec les cases à vérifier. Sans compte, et rien n'est conservé.",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Tous (navigateur web)",
+            "inLanguage": "fr",
+            "url": "https://caseoubliee.fr/",
+            "publisher": {
+              "@id": "https://petitrouage.github.io/#organisation"
+            }
+          }
+        }
+      ]
+    }
   ]
 }
 </script>
