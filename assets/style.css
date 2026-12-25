@@ -211,9 +211,10 @@ th { color: var(--discret); font-weight: 600; }
 hr { margin: 3rem 0; border: 0; border-top: 2px solid var(--ligne); }
 .politique footer { margin-top: 2.5rem; padding-top: 16px; border-top: 2px solid var(--ligne); color: var(--discret); font-size: .9rem; }
 
-/* ---------- Accueil : deux espaces (applications mobiles / SaaS) ---------- */
+/* ---------- Accueil : trois espaces (services / applications mobiles / SaaS) ---------- */
 
-.espaces { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; max-width: 640px; margin: 28px auto 0; }
+.espaces { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 28px auto 0; }
+@media (max-width: 700px) { .espaces { grid-template-columns: 1fr; } }
 .espace {
   display: flex;
   flex-direction: column;
@@ -233,3 +234,18 @@ hr { margin: 3rem 0; border: 0; border-top: 2px solid var(--ligne); }
 .intro-espace { margin: -.3rem 0 1.1rem; color: var(--discret); }
 /* Icônes des SaaS : tuile claire neutre pour que chaque icône reste lisible en thème clair comme en thème sombre */
 .carte-entete .icone-saas { padding: 11px; background: #f8f5ee; box-shadow: 0 2px 10px var(--ombre-icone), inset 0 0 0 1px rgb(11 16 32 / .08); }
+
+/* ---------- Accueil : services (création et référencement) ---------- */
+
+/* Trois créations sur la première ligne, les deux offres de référencement sur la seconde */
+.services { display: grid; grid-template-columns: repeat(6, 1fr); gap: 20px; }
+.services .carte { grid-column: span 2; }
+.services .carte:nth-child(n + 4) { grid-column: span 3; }
+.services h3 { margin: 0; }
+.services .carte p:not(.liens) { margin-top: 10px; }
+@media (max-width: 760px) { .services { grid-template-columns: 1fr; } .services .carte:nth-child(n) { grid-column: auto; } }
+.definitions { margin: 20px 4px; font-size: .95rem; }
+.definitions dt { color: var(--titre); }
+.appel { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px 28px; }
+.appel p { flex: 1 1 300px; margin: 0; }
+.appel .actions { flex: 0 1 auto; }
